@@ -34,7 +34,7 @@ jobs:
           pwd
           ls -la
           cat Makefile
-          cd helm
+          cd helm/helm
           make upgrade component_name=${{ inputs.component_name }} github_sha=${GITHUB_SHA} cluster_env=dev
 
   qa-deploy:
