@@ -31,6 +31,9 @@ jobs:
           repository: kalyanazuredevops14/learn-helm
           path: helm
       - run: |
+          pwd
+          ls -la
+          cat Makefile
           cd helm
           make upgrade component_name=${{ inputs.component_name }} github_sha=${GITHUB_SHA} cluster_env=dev
 
