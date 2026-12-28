@@ -48,7 +48,7 @@ jobs:
           repository: kalyanazuredevops14/learn-helm
           path: helm
       - run: |
-          echo cd helm
+          echo cd helm/helm
           echo make upgrade component_name=${{ inputs.component_name }} github_sha=${GITHUB_SHA} cluster_env=qa
 
   uat-deploy:
